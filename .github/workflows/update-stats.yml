@@ -1,0 +1,45 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: "47 15 * * *"   # every day at 00:47 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/stats_cards.py"
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/stats_cards.py
+      - name: Commit if changed
+        # Committed as github-actions[bot] so the daily refresh does not add
+        # contributions or streak days to the profile by itself.
+        run: |
+          git add assets/stats
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stats cards"
+          git pull --rebase origin main
+          git push
