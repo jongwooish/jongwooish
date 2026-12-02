@@ -2,22 +2,22 @@
 <rect x="0.5" y="0.5" rx="4.5" width="299" height="159" fill="#040f0f" stroke="#e4e2e2" stroke-opacity="1"/>
 <text x="25" y="35" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#00b3ff" text-anchor="start">Most Used Languages</text>
 <mask id="bar"><rect x="25" y="55" width="250" height="8" rx="5" fill="white"/></mask>
-<rect mask="url(#bar)" x="25.00" y="55" width="81.48" height="8" fill="#dea584"/>
-<rect mask="url(#bar)" x="106.48" y="55" width="61.52" height="8" fill="#3572A5"/>
-<rect mask="url(#bar)" x="168.01" y="55" width="51.61" height="8" fill="#f1e05a"/>
-<rect mask="url(#bar)" x="219.62" y="55" width="23.75" height="8" fill="#4F5D95"/>
-<rect mask="url(#bar)" x="243.37" y="55" width="17.56" height="8" fill="#e34c26"/>
-<rect mask="url(#bar)" x="260.93" y="55" width="14.07" height="8" fill="#663399"/>
-<circle cx="30" cy="86" r="5" fill="#dea584"/>
-<text x="42" y="90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">Rust 30.81%</text>
+<rect mask="url(#bar)" x="25.00" y="55" width="97.16" height="8" fill="#f1e05a"/>
+<rect mask="url(#bar)" x="122.16" y="55" width="58.57" height="8" fill="#3572A5"/>
+<rect mask="url(#bar)" x="180.73" y="55" width="51.13" height="8" fill="#dea584"/>
+<rect mask="url(#bar)" x="231.86" y="55" width="16.50" height="8" fill="#663399"/>
+<rect mask="url(#bar)" x="248.37" y="55" width="14.90" height="8" fill="#4F5D95"/>
+<rect mask="url(#bar)" x="263.27" y="55" width="11.73" height="8" fill="#e34c26"/>
+<circle cx="30" cy="86" r="5" fill="#f1e05a"/>
+<text x="42" y="90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">JavaScript 37.21%</text>
 <circle cx="180" cy="86" r="5" fill="#3572A5"/>
-<text x="192" y="90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">Python 23.26%</text>
-<circle cx="30" cy="111" r="5" fill="#f1e05a"/>
-<text x="42" y="115" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">JavaScript 19.51%</text>
-<circle cx="180" cy="111" r="5" fill="#4F5D95"/>
-<text x="192" y="115" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">PHP 8.98%</text>
-<circle cx="30" cy="136" r="5" fill="#e34c26"/>
-<text x="42" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">HTML 6.64%</text>
-<circle cx="180" cy="136" r="5" fill="#663399"/>
-<text x="192" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">CSS 5.32%</text>
+<text x="192" y="90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">Python 22.43%</text>
+<circle cx="30" cy="111" r="5" fill="#dea584"/>
+<text x="42" y="115" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">Rust 19.58%</text>
+<circle cx="180" cy="111" r="5" fill="#663399"/>
+<text x="192" y="115" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">CSS 6.32%</text>
+<circle cx="30" cy="136" r="5" fill="#4F5D95"/>
+<text x="42" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">PHP 5.71%</text>
+<circle cx="180" cy="136" r="5" fill="#e34c26"/>
+<text x="192" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="400" fill="#0cf574" text-anchor="start">HTML 4.49%</text>
 </svg>
