@@ -56,6 +56,7 @@
 <!-- REPOS:START -->
 | 저장소 | 설명 | 언어 | 업데이트 |
 | --- | --- | --- | --- |
+| [Kubernetes-ONCE-UPON-AN-ESCAPE](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE) | First-person 3D fairy-tale escape room in your browser — every player gets a private Kubernetes room Pod. 5 themes, story & endings, co-op, 6 languages. Play on the web, Windows, Docker or kubeadm. | JavaScript | 2026-12-02 |
 | [Network](https://github.com/jongwooish/Network) | Cisco 스위칭 정리: VLAN·Trunk, RSTP, STP, MSTP, STP Tuning (EVE-NG 실습 캡처 포함) | — | 2026-12-02 |
 | [SteamOS-Unattended](https://github.com/jongwooish/SteamOS-Unattended) | Unattended, idempotent setup for SteamOS (Steam Deck): Flatpak apps, distrobox containers, Hangul input and backups that survive OS updates. Tested on VMware with a custom vmwgfx build. | Shell | 2026-11-26 |
 | [Claude-Squeeze](https://github.com/jongwooish/Claude-Squeeze) | 긴 명령어 출력이 Claude의 컨텍스트에 들어가지 않게 막는 Claude Code용 토큰 절약 도구 (Rust, 의존성 0개) | Rust | 2026-11-24 |
