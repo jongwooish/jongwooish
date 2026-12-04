@@ -56,8 +56,8 @@
 <!-- REPOS:START -->
 | Repository | Description | Language | Updated |
 | --- | --- | --- | --- |
-| [Kubernetes-ONCE-UPON-AN-ESCAPE](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE) | First-person 3D fairy-tale escape room in your browser — every player gets a private Kubernetes room Pod. 5 themes, story & endings, co-op, 6 languages. Play on the web, Windows, Docker or kubeadm. | JavaScript | 2026-12-02 |
-| [Network](https://github.com/jongwooish/Network) | Cisco switching study notes: VLANs & trunks, RSTP, STP, MSTP and STP tuning, with EVE-NG lab captures | — | 2026-12-02 |
+| [Kubernetes-ONCE-UPON-AN-ESCAPE](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE) | First-person 3D fairy-tale escape room in your browser — every player gets a private Kubernetes room Pod. 5 themes, story & endings, co-op, 6 languages. Play on the web, Windows, Docker or kubeadm. | JavaScript | 2026-12-04 |
+| [Network](https://github.com/jongwooish/Network) | Cisco switching study notes: VLANs & trunks, RSTP, STP, MSTP and STP tuning, with EVE-NG lab captures | — | 2026-12-04 |
 | [SteamOS-Unattended](https://github.com/jongwooish/SteamOS-Unattended) | Unattended, idempotent setup for SteamOS (Steam Deck): Flatpak apps, distrobox containers, Hangul input and backups that survive OS updates. Tested on VMware with a custom vmwgfx build. | Shell | 2026-11-26 |
 | [Claude-Squeeze](https://github.com/jongwooish/Claude-Squeeze) | Keeps long command output out of Claude's context. A token saver for Claude Code, written in Rust with zero dependencies | Rust | 2026-11-24 |
 | [JJongMarket-IDC-Lab](https://github.com/jongwooish/JJongMarket-IDC-Lab) | Built a whole company's infrastructure on 8 Debian VMs for a fictional online shop moving from the cloud to an IDC: firewall, HA web, DNS, VPN, backup and monitoring | PHP | 2026-11-20 |
