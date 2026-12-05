@@ -17,6 +17,6 @@
 <text x="50" y="158" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="600" fill="#0cf574" text-anchor="start">Contributed to (last year):</text>
 <text x="245" y="158" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="600" fill="#0cf574" text-anchor="start">0</text>
 <circle cx="390" cy="108" r="40" stroke="#00b3ff" stroke-opacity="0.2" stroke-width="6"/>
-<circle cx="390" cy="108" r="40" stroke="#00b3ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="70.6 251.3" transform="rotate(-90 390 108)"/>
+<circle cx="390" cy="108" r="40" stroke="#00b3ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="70.8 251.3" transform="rotate(-90 390 108)"/>
 <text x="390" y="117" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="26" font-weight="800" fill="#0cf574" text-anchor="middle">B-</text>
 </svg>
