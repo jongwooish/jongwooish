@@ -56,8 +56,9 @@
 <!-- REPOS:START -->
 | リポジトリ | 説明 | 言語 | 更新 |
 | --- | --- | --- | --- |
+| [OUTAGE-Bench](https://github.com/jongwooish/OUTAGE-Bench) | It's 3 AM. The pager is screaming. Who fixes it first? — Infrastructure outage simulator & AI benchmark | — | 2026-12-08 |
+| [Network](https://github.com/jongwooish/Network) | Cisco スイッチングのまとめ: VLAN・トランク、RSTP、STP、MSTP、STP チューニング（EVE-NG 実習キャプチャー付き） | — | 2026-12-08 |
 | [Kubernetes-ONCE-UPON-AN-ESCAPE](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE) | First-person 3D fairy-tale escape room in your browser — every player gets a private Kubernetes room Pod. 5 themes, story & endings, co-op, 6 languages. Play on the web, Windows, Docker or kubeadm. | JavaScript | 2026-12-04 |
-| [Network](https://github.com/jongwooish/Network) | Cisco スイッチングのまとめ: VLAN・トランク、RSTP、STP、MSTP、STP チューニング（EVE-NG 実習キャプチャー付き） | — | 2026-12-04 |
 | [SteamOS-Unattended](https://github.com/jongwooish/SteamOS-Unattended) | Unattended, idempotent setup for SteamOS (Steam Deck): Flatpak apps, distrobox containers, Hangul input and backups that survive OS updates. Tested on VMware with a custom vmwgfx build. | Shell | 2026-11-26 |
 | [Claude-Squeeze](https://github.com/jongwooish/Claude-Squeeze) | 長いコマンド出力を Claude のコンテキストに入れない、Claude Code 用のトークン節約ツール（Rust、依存関係ゼロ） | Rust | 2026-11-24 |
 | [JJongMarket-IDC-Lab](https://github.com/jongwooish/JJongMarket-IDC-Lab) | 架空のオンラインショップがクラウドから IDC へ移るという設定で、Debian VM 8 台に会社のインフラ全体を構築（ファイアウォール、Web 冗長化、DNS、VPN、バックアップ、監視） | PHP | 2026-11-20 |
