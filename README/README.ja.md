@@ -56,7 +56,7 @@
 <!-- REPOS:START -->
 | リポジトリ | 説明 | 言語 | 更新 |
 | --- | --- | --- | --- |
-| [OUTAGE-Bench](https://github.com/jongwooish/OUTAGE-Bench) | It's 3 AM. The pager is screaming. Who fixes it first? — Infrastructure outage simulator & AI benchmark | Python | 2026-12-08 |
+| [OUTAGE-Bench](https://github.com/jongwooish/OUTAGE-Bench) | It's 3 AM. The pager is screaming. Who fixes it first? — Infrastructure outage simulator & AI benchmark | Python | 2026-12-09 |
 | [Network](https://github.com/jongwooish/Network) | Cisco スイッチングのまとめ: VLAN・トランク、RSTP、STP、MSTP、STP チューニング（EVE-NG 実習キャプチャー付き） | — | 2026-12-08 |
 | [Kubernetes-ONCE-UPON-AN-ESCAPE](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE) | First-person 3D fairy-tale escape room in your browser — every player gets a private Kubernetes room Pod. 5 themes, story & endings, co-op, 6 languages. Play on the web, Windows, Docker or kubeadm. | JavaScript | 2026-12-04 |
 | [SteamOS-Unattended](https://github.com/jongwooish/SteamOS-Unattended) | Unattended, idempotent setup for SteamOS (Steam Deck): Flatpak apps, distrobox containers, Hangul input and backups that survive OS updates. Tested on VMware with a custom vmwgfx build. | Shell | 2026-11-26 |
